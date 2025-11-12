@@ -1,0 +1,19 @@
+Console.WriteLine("");
+
+string value = "abc123";
+char[] valueArray = value.ToCharArray();
+Array.Reverse(valueArray);
+string resultString = new string(valueArray);
+string resultJoin = String.Join(",", valueArray);
+
+Console.WriteLine($"Reversed string: {resultString}");
+Console.WriteLine($"Joined string: {resultJoin}");
+
+string[] items = resultJoin.Split(',');
+Console.WriteLine("Split items:");
+foreach (string item in items)
+{
+  Console.WriteLine(item);
+}
+
+Console.WriteLine("");
